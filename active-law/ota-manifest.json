@@ -1,8 +1,8 @@
 {
   "version": "8.1.1",
   "url": "https://active-octa.aalliiee81997.workers.dev/active-law/active-law-ota.zip",
-  "sha256": "e671b54cfd1904473cb960a8e66e3d325acef4af582bcbf4e608dc6d70099051",
+  "sha256": "31abe77e0c58f1e2e72239480e5a05605816d554fd947edb3527a5cb8d79c5d2",
   "size": "0.63 MB",
-  "signature": "IS+wiQpJCzIFKT3hs+sroYQpStXbDeItmMJGJvPFSYVHpvLqPA6D8VM3zY06HqMURiLxRVad/NN1Q4JI1Qdi4g==",
+  "signature": "qr/sh7zSdHVimaz/CW5nvIGyho3FvhY71mt0b0CCap+K+04esjhWCSh+VYncDz9sspWwPHSPGozg3RV5dWkLog==",
   "notes": "تحديث v7.9.9:\n- توحيد الترويسة في سطر واحد مدمج مع شارة مدة التفعيل المختصرة.\n- منع تداخل قائمة المظهر والخصوصية مع أيقونات الشريط السفلي."
 }
