@@ -1,8 +1,8 @@
 {
   "version": "1.0.54",
   "url": "https://active-octa.aalliiee81997.workers.dev/majd-law/majd-law-ota.zip",
-  "sha256": "c80d908caf710ef10410f0f6276fa656e24ed3163538ad5c72b641979c32d1a7",
-  "size": "1.40 MB",
-  "signature": "f9JBjobRQJE2jgMYshD9mhd8pU8fBv7Kbt08vHjytqPvwitDYkxkFRtp17fuPnGuxDrG1I7hh+oWneM/W7GUBQ==",
+  "sha256": "b8f6ee9081b9ad5075ca8e8358fc11b30c5b3dc5e062a8842228ae04fd85f684",
+  "size": "1.41 MB",
+  "signature": "axqCZbSQjdywALAYoA+Cz9ScsnFYdF9YIDyrHCkcVomNT0l3aDeuZKP0gACMdMwWB99kG4oGXQy0wbyGmXRXNA==",
   "notes": "تحسينات في الأداء واستقرار النظام"
 }
