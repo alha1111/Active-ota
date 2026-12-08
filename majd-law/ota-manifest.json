@@ -1,8 +1,8 @@
 {
-  "version": "1.0.90",
+  "version": "1.0.91",
   "url": "https://active-octa.aalliiee81997.workers.dev/majd-law/majd-law-ota.zip",
-  "sha256": "8850feb153db30188aa2c741b694c02cc563edc906c8436d8d4a29bc88a9d966",
+  "sha256": "b70dcab1cffb763763a7434080ef919e816b9e0c00b9c969c0d85ec451b3b3a7",
   "size": "1.48 MB",
-  "signature": "rwNh+XVcy2IzivoUiZczvcEsvtOmUyCfnTITWLm7qBOFXiCYbYHZHcnhqAm3KMIFGzqCxKcKaEjrSygHqDWONQ==",
-  "notes": "تحسينات في الأداء واستقرار النظام"
+  "signature": "solFmhevqdS4A/75As54CK4ZOAkcaj7wEllYfCGsqSktVnxWalkVq0Ie+N+SrJupwxaIxwxi6WWPcN3y836pLQ==",
+  "notes": "تحسينات حذف مرفقات الإضبارة، تقييد صلاحيات STAFF، والتحقق من المزامنة."
 }
