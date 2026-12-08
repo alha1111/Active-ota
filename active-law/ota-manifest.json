@@ -1,8 +1,8 @@
 {
-  "version": "8.1.1",
+  "version": "8.1.2",
   "url": "https://active-octa.aalliiee81997.workers.dev/active-law/active-law-ota.zip",
-  "sha256": "f1d634a4a67736405ac72c25c118a0b65681804f13d0ed4c2aa79bd0f229a4c9",
-  "size": "0.63 MB",
-  "signature": "3ttaEwVkN+/4CEGjw2WFV8n63+SQLM77DpOTUXo0tvAJrSG0rWvOyN4uUrl8adtYLcIpasfqs2m61jbz8aAPDQ==",
-  "notes": "تحديث v7.9.9:\n- توحيد الترويسة في سطر واحد مدمج مع شارة مدة التفعيل المختصرة.\n- منع تداخل قائمة المظهر والخصوصية مع أيقونات الشريط السفلي."
+  "sha256": "0526c56f2d1cdb0d19c0913722c3c1e009ef7e59f999820e0eed4a457e67ff60",
+  "size": "0.64 MB",
+  "signature": "iBmKJMlXm1+4i+SJyC/rw05fa+TpjK7bLT4tNZI9oxcwN/0DSL8eXpYJ2jumety1V3uRnRu28TSEoX3cS4BG/Q==",
+  "notes": "تحديث v8.1.2:\n- دمج مساعد Active Law الذكي (AI) مع حفظ السياق والبحث الداخلي في بيانات الموكلين/الإضبارات.\n- قوالب جاهزة لصياغة المذكرات (إمهال، لائحة جوابية، إنذار عدلي، إسقاط حق) مع نسخ/حفظ.\n- إعدادات AI (أوفلاين/Gemini/OpenAI-Compatible) مع بوابة ترخيص وصلاحيات vault:read/write.\n- تطبيع الحروف العربية وفهم اللهجة في البحث."
 }
