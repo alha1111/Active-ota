@@ -1,8 +1,8 @@
 {
-  "version": "1.0.92",
+  "version": "1.0.93",
   "url": "https://active-octa.aalliiee81997.workers.dev/majd-law/majd-law-ota.zip",
-  "sha256": "b13d72abe37e7f4535b87a1278013e6fc665623d09925b8e5765624867db7c2f",
+  "sha256": "44ca810851beeb44882c64ffce77bbf0b864e1c06ed77600562575fdac710a87",
   "size": "1.49 MB",
-  "signature": "VJccQZiidMmsyYe7XPP5F6scTi38bHcBDtGQonnC8U5t9IPoilh7UeQxLMuk1svVqYlBLYXNVZSY6qC9s2+9Hw==",
-  "notes": "تحسين ترتيب الواجهة: بطاقات مدمجة، أزرار متساوية، عدّاد على الأيقونة، بحث داخل القوائم، وتنسيق موحّد للتواريخ والقوائم."
+  "signature": "LLOYrLyD4MORtMtns9ZAtw2dXHa2Ka3H4R499izzCnMlYiL5U+/ETwnj8IHGcH8UO7sH3WQ/fX9isr+s1Z4rDA==",
+  "notes": "تحسين ترتيب الواجهة: بطاقات مدمجة، أزرار متساوية، عدّاد على الأيقونة، بحث داخل القوائم، وتنسيق موحّد للتواريخ والقوائم. إصلاح: شريط تداول الإضبارة (حذف خياري \"في المكتب\"/\"لدى القاضي\" فقط)، عدادات داخل البطاقات، أزرار تعديل/حذف للتبليغ والكشوفات والدفعات، منتقي تاريخ/وقت مخصص (ثيم داكن/ذهبي)."
 }
