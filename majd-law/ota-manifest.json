@@ -1,8 +1,8 @@
 {
-  "version": "1.0.91",
+  "version": "1.0.92",
   "url": "https://active-octa.aalliiee81997.workers.dev/majd-law/majd-law-ota.zip",
-  "sha256": "b70dcab1cffb763763a7434080ef919e816b9e0c00b9c969c0d85ec451b3b3a7",
-  "size": "1.48 MB",
-  "signature": "solFmhevqdS4A/75As54CK4ZOAkcaj7wEllYfCGsqSktVnxWalkVq0Ie+N+SrJupwxaIxwxi6WWPcN3y836pLQ==",
-  "notes": "تحسينات حذف مرفقات الإضبارة، تقييد صلاحيات STAFF، والتحقق من المزامنة."
+  "sha256": "b13d72abe37e7f4535b87a1278013e6fc665623d09925b8e5765624867db7c2f",
+  "size": "1.49 MB",
+  "signature": "VJccQZiidMmsyYe7XPP5F6scTi38bHcBDtGQonnC8U5t9IPoilh7UeQxLMuk1svVqYlBLYXNVZSY6qC9s2+9Hw==",
+  "notes": "تحسين ترتيب الواجهة: بطاقات مدمجة، أزرار متساوية، عدّاد على الأيقونة، بحث داخل القوائم، وتنسيق موحّد للتواريخ والقوائم."
 }
