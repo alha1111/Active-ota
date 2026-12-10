@@ -1,8 +1,8 @@
 {
   "version": "1.7.0",
   "url": "https://active-octa.aalliiee81997.workers.dev/active-study/active-study-ota.zip",
-  "sha256": "49f0849bd1cb429ef7afe08c16a62a614ff3c50a17ab6c06c7daf26ceec42ea9",
+  "sha256": "02ad3a20f253f381df8e07b4daeb3cefad72209dfad9c1e28f28d2a57c512638",
   "size": "0.52 MB",
-  "signature": "i6jS5KVPlQMGnvbiLkDLnW9tJ8fssfudwi4m/ijVAhRjFiUsGR5NnVj8iZokvnycHxXyOpLEgfMXpWl1HAWl+A==",
+  "signature": "lh+6de/iW4QbR5WDlDRsrFzWRcmoWKsQXUjqmMWW1hbhsV2RC6POzKUZ/+9BxD2luafY27is6DNGps3fCcOkYA==",
   "notes": "• تفعيل فحص التحديثات الهوائية الفوري v1.5.2\n• تحسين استجابة أزرار الإعدادات والتحديث"
 }
