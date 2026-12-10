@@ -1,8 +1,8 @@
 {
-  "version": "1.0.109",
+  "version": "1.0.110",
   "url": "https://active-octa.aalliiee81997.workers.dev/majd-law/majd-law-ota.zip",
-  "sha256": "dd04f47ac5e014117ba667aa99574c6f11ba89b8d4ae8d085f4d0af8cc174c00",
+  "sha256": "8fbebabb057130700176abcb3dbe723fcfe198628f426b172aaba5b7d12a2e81",
   "size": "1.50 MB",
-  "signature": "mIj1iYYVNQrXV8UqmpsULmMmcRYBxqV8eHKAxvZi1C2ITNgLiIVT1LavZOiIuFqlJ4i9kKdy5Zm4hSSEa98tnQ==",
-  "notes": "v1.0.109 — إصلاح نهائي لنظام التحديثات (OTA)\n\n• حذف الكود الوهمي القديم الذي كان يعرض رسالة ثابتة (1.0.106).\n• ربط زر \"فحص التحديثات\" بالدالة الحقيقية (checkMajdLawOta).\n• الآن سيعمل التحديث التلقائي على الهاتف بشكل صحيح، وسيظهر الإصدار الحقيقي.\n• تحسين استقرار نظام OTA."
+  "signature": "+pjkWkmcGajy3R3U01Etx8FK3ziuPl8bvJGFdDiGy7YEC1ak33672ooPbiK/TgKGKklsdCJ9zqrtltaQE+PV5Q==",
+  "notes": "v1.0.110 — إصلاح نهائي لنظام التحديثات (OTA)\n\n• ضمان نسخ ota-client.js إلى حزمة dist (كان مفقوداً، مما عطل الزر).\n• ربط زر \"فحص التحديثات\" بالدالة الحقيقية (checkMajdLawOta) على الهاتف.\n• الآن سيعمل الزر على الهاتف، وسيتمكن التطبيق من استقبال التحديثات المستقبلية."
 }
