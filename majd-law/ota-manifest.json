@@ -1,8 +1,8 @@
 {
-  "version": "1.0.110",
+  "version": "1.0.111",
   "url": "https://active-octa.aalliiee81997.workers.dev/majd-law/majd-law-ota.zip",
-  "sha256": "8fbebabb057130700176abcb3dbe723fcfe198628f426b172aaba5b7d12a2e81",
+  "sha256": "ccf5231c877edc3070dade5cb82d521ec2d11897bfa135bc79b8cbe13ff606f1",
   "size": "1.50 MB",
-  "signature": "+pjkWkmcGajy3R3U01Etx8FK3ziuPl8bvJGFdDiGy7YEC1ak33672ooPbiK/TgKGKklsdCJ9zqrtltaQE+PV5Q==",
-  "notes": "v1.0.110 — إصلاح نهائي لنظام التحديثات (OTA)\n\n• ضمان نسخ ota-client.js إلى حزمة dist (كان مفقوداً، مما عطل الزر).\n• ربط زر \"فحص التحديثات\" بالدالة الحقيقية (checkMajdLawOta) على الهاتف.\n• الآن سيعمل الزر على الهاتف، وسيتمكن التطبيق من استقبال التحديثات المستقبلية."
+  "signature": "ntBB028vEapzHgYomV/Zl8OHJ1aXDcEBue8t4yHM51nyqnkdmFpzZbd4RItHw49rEFLFlD2lfbWFf5PiEJJinA==",
+  "notes": "v1.0.111 — إصلاح جذري لنظام التحديثات (OTA)\n\n• دمج ota-client.js داخل bundle.js لضمان تحميله على الهاتف.\n• إزالة الاعتماد على <script> خارجي في index.html.\n• الآن سيعمل زر \"فحص التحديثات\" على الهاتف بشكل مؤكد."
 }
