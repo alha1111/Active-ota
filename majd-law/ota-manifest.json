@@ -1,8 +1,8 @@
 {
   "version": "1.0.113",
   "url": "https://active-octa.aalliiee81997.workers.dev/majd-law/majd-law-ota.zip",
-  "sha256": "c18800c468d24c126950794f7851f32b92c9c779812ee673a2655ab74b8098d7",
+  "sha256": "9831a21633f72f7f740ce7c37d9c873cfe23f79c0f2634eaf6cd195942eb43f7",
   "size": "1.50 MB",
-  "signature": "+54REe+ixE1eU4MV70x3cG+VIG/5cTiyMvI62rU22tr6PzdTgNkgpTfjG97Fo88ZHV9dFxC358JKg9F2RVFgzg==",
+  "signature": "UpGbvq8fjeTDMfVN+nlTo+htuK+aufBZ/pEqFQxtAR6wJnDq3LRUNgo0usAApbnl3aMt9q1q19LX8T3PxcVlfA==",
   "notes": "v1.0.113 — إصلاح استجابة زر فحص OTA (toast غير معرّف + تفويض النقر)\n\n• تعريض toast عالمياً (window.toast) حتى تتمكن وحدة ota-client.js المستخرجة من عرض رسائل التقدم.\n• استبدال الربط прямой بتفويض نقر على مستوى document (يعمل حتى لو فات الربط أو أُعيد رسم الشاشة).\n• إضافة try/catch في معالج النقر لعرض أي خطأ.\n\nv1.0.112 — إصلاح بناء APK (versionCode، cap sync، app name) ودمج عميل OTA\n\n• دمج ota-client.js في bundle.js (إضافة import \"./ota-client.js\" في main.js).\n• إزالة كود mock (v1.0.106) واستبدال binding بنمط readyState (يعمل حتى لو DOMContentLoaded أُطلق مسبقاً).\n• إصلاح بناء APK: versionCode ديناميكي (GITHUB_RUN_NUMBER) بدلاً من قيمة ثابتة 4.\n• إصلاح بناء APK: استخدام npx cap sync android (بدلاً من cap copy) لتسجيل plugins (capacitor-updater).\n• إصلاح بناء APK: default app_name = majd-law (بدلاً من active-keygen).\n\nv1.0.111 — إصلاح جذري لنظام التحديثات (OTA)\n\n• دمج ota-client.js داخل bundle.js لضمان تحميله على الهاتف.\n• إزالة الاعتماد على <script> خارجي في index.html.\n• الآن سيعمل زر \"فحص التحديثات\" على الهاتف بشكل مؤكد."
 }
