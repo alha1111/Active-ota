@@ -1,8 +1,8 @@
 {
   "version": "1.0.106",
   "url": "https://active-octa.aalliiee81997.workers.dev/majd-law/majd-law-ota.zip",
-  "sha256": "acecc6727d4a548d112ca7b6d4c9a67376c4e9bc83a91d7c4e2718f829943efc",
+  "sha256": "8a749e419e02b2e407053b7b6e84bc587ce156b21d3aa508d3e1856c7257e69a",
   "size": "1.50 MB",
-  "signature": "chkt0gE2MibUbNdOUNL51u8rT/Uk5RcOaau0sQ6MtPvGpOWIXvoVGBg4QN/ZBzyhibpY3SzYkvP5ZU3ehB5PZA==",
+  "signature": "9977cc4O/oxbDqXTud+Cew0WIfnZ18hmymkX4pd6RaeeW1T4z5vSxH8uKtWCO7U+lyRn5C3JMDam2H180k7gLw==",
   "notes": "v1.0.106 — إصلاح زر فحص التحديثات (OTA)\n\n• إضافة كود فحص التحديثات مباشرة في main.js لضمان دمجه في bundle.js.\n• إصلاح مشكلة عدم استجابة زر \"فحص التحديثات\" في الإعدادات.\n• إظهار إشعار \"جاري فحص التحديثات...\" عند الضغط على الزر.\n• إصلاح البنية التحتية (package-lock.json و .gitignore) لضمان استقرار النشر."
 }
