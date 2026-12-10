@@ -1,8 +1,8 @@
 {
-  "version": "1.0.107",
+  "version": "1.0.108",
   "url": "https://active-octa.aalliiee81997.workers.dev/majd-law/majd-law-ota.zip",
-  "sha256": "4eac3229822cb8ff868e5858b6fb974d7d918c2d6083ebd2a1b25670b331e901",
+  "sha256": "359246e9eed80f1ef70a70fe1205d1b86484954c4493f37da9e84c60a3b814df",
   "size": "1.50 MB",
-  "signature": "YVaT/uxMJdNhBCFqXbOAadYY5Bc8e64PhuXlrtps2pwo0EaYoJMwhWsmJZKnQYfvn9C8nNfonwGdyBHOjWJU4w==",
+  "signature": "bTlFdPetx/2r2UfY3zqJMFoidB0XD0O1EKu5i+CLRXvgTls467C07sSG8eurJN9GGdOo4AJtqFAAK8+v2gYoog==",
   "notes": "v1.0.107 — تحسينات في التصميم وتنظيف الكود\n\n• إصلاح ترتيب أزرار بطاقة الموكل (شبكة 2×2 متناسقة).\n• إصلاح فلاتر الإضبارة (3+2) لمنع خروج النص عن الإطار.\n• تنظيف ui-tune.css من الكتل الميتة والتكرارات (حذف كتلة oval-pill القديمة).\n• تحسين الأداء العام وتقليل حجم CSS."
 }
