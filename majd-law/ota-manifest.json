@@ -1,8 +1,8 @@
 {
-  "version": "1.0.104",
+  "version": "1.0.105",
   "url": "https://active-octa.aalliiee81997.workers.dev/majd-law/majd-law-ota.zip",
-  "sha256": "02e20b8485679bdc0717133cb3898c227d65abb8e5b5d0b07c0cd1e7406f27ec",
+  "sha256": "a242275959ec0e7b92314ce60ed3655980916276cea8dfc6beea511e203d2c1c",
   "size": "1.50 MB",
-  "signature": "Qj5xnEBrM8ciartNkieBaQ+UJzzyUWDPPjP3OuXR79uVW37OPOITERsyGEv/Izn/YIyxN78P1p/TuKneblGSFg==",
-  "notes": "v1.0.104 — إصلاح مشاركة PDF للإضبارة والموكل\n\n• تفعيل زر \"مشاركة/تصدير PDF\" في شاشة تفاصيل الإضبارة\n• تفعيل زر \"ملف الموكل الشامل (PDF)\" في شاشة الموكل\n• ربط الأزرار بدوال التصدير الموجودة في pdf-export.js\n• تصميم PDF يشمل: بيانات الموكل، الجلسات، الأتعاب، الدفعات، المرفقات\n• إصلاح خطأ استيراد دوال PDF المفقودة في main.js"
+  "signature": "DMq1vpnxXUq+FST6G33VX++hoX2LYjOhuIRZqMoiUFG/QXpZHcnuF9Gp1OdISRebB4Zhy+0jbip28k9epG9xlw==",
+  "notes": "v1.0.105 — تحسينات شاملة في واجهة المرفقات\n\n• تصميم جديد كلياً لقسم المرفقات: زر رفع كبير، وأزرار الكاميرا وZIP بأيقونات SVG احترافية.\n• إصلاح جذري لعملية الرفع: بمجرد اختيار الصور من المعرض، يتم رفعها فوراً (One-Click Upload).\n• دعم اختيار عدة صور أو ملفات PDF دفعة واحدة.\n• إزالة حقل \"عنوان المرفق\" لتسريع العملية، والاعتماد على اسم الملف تلقائياً.\n• إمكانية تعديل اسم المرفق لاحقاً من زر \"تعديل\"."
 }
