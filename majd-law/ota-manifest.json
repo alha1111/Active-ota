@@ -1,8 +1,8 @@
 {
-  "version": "1.0.103",
+  "version": "1.0.104",
   "url": "https://active-octa.aalliiee81997.workers.dev/majd-law/majd-law-ota.zip",
-  "sha256": "b45047ecd1353d9eb92c625437ba0feea30eb500ec257c5307f683d1b7920582",
-  "size": "1.49 MB",
-  "signature": "O3hWQrqWaxXtlYI7exzVm7SUMbIYRW67K0I+x7k1+YlUW3X8/LhH88/MK2Nd8yb7UIG7nhvq82BKIwtTCg44bQ==",
-  "notes": "v1.0.103 — تحسينات في البنية التحتية وتحرير مساحة للتطوير\n\n• إعادة هيكلة الكود: نقل منطق التحديث الهوائي (OTA) إلى ملف مستقل (ota-client.js)\n• تحرير ~6.4 كيلوبايت من main.js لدعم التوسع المستقبلي للتطبيق\n• إصلاح أداة البناء: منع نشر الملفات الاحتياطية (.bak) في حزمة OTA\n• تحسين سلامة الحزمة النهائية: index.html يحمل الآن bundle.js فقط\n• لا تغيير في واجهة المستخدم أو الوظائف الحالية"
+  "sha256": "02e20b8485679bdc0717133cb3898c227d65abb8e5b5d0b07c0cd1e7406f27ec",
+  "size": "1.50 MB",
+  "signature": "Qj5xnEBrM8ciartNkieBaQ+UJzzyUWDPPjP3OuXR79uVW37OPOITERsyGEv/Izn/YIyxN78P1p/TuKneblGSFg==",
+  "notes": "v1.0.104 — إصلاح مشاركة PDF للإضبارة والموكل\n\n• تفعيل زر \"مشاركة/تصدير PDF\" في شاشة تفاصيل الإضبارة\n• تفعيل زر \"ملف الموكل الشامل (PDF)\" في شاشة الموكل\n• ربط الأزرار بدوال التصدير الموجودة في pdf-export.js\n• تصميم PDF يشمل: بيانات الموكل، الجلسات، الأتعاب، الدفعات، المرفقات\n• إصلاح خطأ استيراد دوال PDF المفقودة في main.js"
 }
