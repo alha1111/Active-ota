@@ -1,8 +1,8 @@
 {
   "version": "8.1.2",
   "url": "https://active-octa.aalliiee81997.workers.dev/active-law/active-law-ota.zip",
-  "sha256": "0526c56f2d1cdb0d19c0913722c3c1e009ef7e59f999820e0eed4a457e67ff60",
+  "sha256": "40d880ee2796a1b735ad2410695ea4fe4f7f6e5b8f98a171a302cfaafc179922",
   "size": "0.64 MB",
-  "signature": "iBmKJMlXm1+4i+SJyC/rw05fa+TpjK7bLT4tNZI9oxcwN/0DSL8eXpYJ2jumety1V3uRnRu28TSEoX3cS4BG/Q==",
+  "signature": "XiOjpKIz+7UO4JYPhwiE6VyjIdfkLzEE7ZvbNeqSGZ8Ely/jKzzN7i2SOl/jLiz+iVHA10rxYchhkfDwlZK+dA==",
   "notes": "تحديث v8.1.2:\n- دمج مساعد Active Law الذكي (AI) مع حفظ السياق والبحث الداخلي في بيانات الموكلين/الإضبارات.\n- قوالب جاهزة لصياغة المذكرات (إمهال، لائحة جوابية، إنذار عدلي، إسقاط حق) مع نسخ/حفظ.\n- إعدادات AI (أوفلاين/Gemini/OpenAI-Compatible) مع بوابة ترخيص وصلاحيات vault:read/write.\n- تطبيع الحروف العربية وفهم اللهجة في البحث."
 }
