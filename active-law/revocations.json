@@ -1,5 +1,7 @@
 {
-  "revocations": {},
-  "updatedAt": 1797693956894,
-  "signature": "qnwqKqubjJYnmeumgBj3UXqKYw1z2ihhOF3bvalPrd3VYezvpBbTZR9y7pT6EHyOsQJjbSkGdeqN5/TFRqNfIQ=="
+  "revocations": {
+    "active-law::ACT-27821777FF55451D": 1797693963980
+  },
+  "updatedAt": 1797693963984,
+  "signature": "e3w7X4Lira4dJdGb2AD3JBwYgntJ3LY859YsxIiRQb2FS/Q/2UE49FA492WuhCLmzn535Ys0I9mpppcyn3656g=="
 }
