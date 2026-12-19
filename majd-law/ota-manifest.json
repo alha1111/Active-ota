@@ -1,8 +1,8 @@
 {
-  "version": "1.1.3",
+  "version": "1.1.4",
   "url": "https://active-octa.aalliiee81997.workers.dev/majd-law/majd-law-ota.zip",
-  "sha256": "82f5050f502b3ea582847e4d00c7e2b94458327af36f83e7ebc44cccad39ddbd",
-  "size": "1.62 MB",
-  "signature": "HFzjSwDz42RXRhbgoXyVvEEa9JGrfPwEvgfoWnGj8ycT3Vn7hO7miyk+Z2lzVC9cNduksrU11+a/xsElinSv/Q==",
-  "notes": "v1.1.3 — تحسين استعلام المزامنة /api/sync: فهرس مركّب (office_id, updated_at, id) + مقارنة صفية (updated_at, id) > (?, ?) لقراءة الصفوف المتغيرة فقط؛ تقليل المزامنة التلقائية من 30 ثانية إلى 2 دقيقة؛ تحديث docs/server-capacity.md (توصية 1 منفّذة)."
+  "sha256": "ed02253c361c41586a0bc52e2a5d0ccd9af1787ac297341f7b30ec5895f896d2",
+  "size": "1.63 MB",
+  "signature": "0NmD8usgMM/cYaN7SunWmtd8d2hpLykXMfRHYd1RwXsh66ddc3Hz0z1azay+V3FAsrYj8TPuyAKTswsFApyVpg==",
+  "notes": "v1.1.4 — تحسين تجربة تحديث OTA: عند وجود تحديث يظهر نافذة واضحة «تحديث متوفر (vX.Y.Z)، هل تريد التنزيل؟» مع زر «تنزيل» و«لاحقاً»؛ عند الموافقة يُحمّل التحديث تلقائياً مع شريط تقدم؛ بعد التحميل يُثبّت التحديث ويعاد التشغيل تلقائياً؛ زر «لاحقاً» يغلق النافذة ويعيد الفحص لاحقاً."
 }
