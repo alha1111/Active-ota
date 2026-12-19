@@ -1,5 +1,7 @@
 {
-  "revocations": {},
-  "updatedAt": 1797694002953,
-  "signature": "5qHT88unZyWwLWwaPM82ii0nOwehDSRqVs/UvLol9vnsVJo3wyTQGSCYja9TslYLbANt0Da8CenUJ/6y/dU4CQ=="
+  "revocations": {
+    "majd-law::ACT-MAJD-OF-001": 1797694101819
+  },
+  "updatedAt": 1797694101829,
+  "signature": "rAYkkOJ097MEre7KtlZz0yqV6U8hgpYdb82P+r/+r5ZxWvl5sZ1f8SFp1UJDkHUU6NDL4EuB84VHq1mE/WY9aw=="
 }
