@@ -1,8 +1,8 @@
 {
-  "version": "1.1.5",
+  "version": "1.1.8",
   "url": "https://active-octa.aalliiee81997.workers.dev/majd-law/majd-law-ota.zip",
-  "sha256": "e0d723ad522b9089fbd54ff25566c10e3146f99d8fb98fdd4602867216da52e1",
+  "sha256": "66e11fcfd05cf615f0341cd5f0150544cee134ac293085b8380001f4815fb1db",
   "size": "1.63 MB",
-  "signature": "/32bLw9yemdCW5///t5vVEMpeT8IaeUqCeTAmlVl/XYr/qVHMUm6V59PmIagNyU1hzXWmENuXCYJw1dCKzZ2fw==",
+  "signature": "xXXMaMNQb4hb3s5VS5sACh+Dgrw3i/dpxY4TqwMeNyuQd3naRzUH3/esyMlik050jsbNuXRWvVCVIno0kwC0Zw==",
   "notes": "v1.1.5 — استبدال أيقونة أندرويد الافتراضية (الروبوت الأخضر) بلوجو التطبيق (icon.png) لجميع كثافات الشاشة (mdpi–xxxhdpi) مع أيقونة دائرية/مربعة و adaptive icon (Android 8+)، وتحديث اسم التطبيق في strings.xml."
 }
