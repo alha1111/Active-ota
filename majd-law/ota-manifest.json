@@ -1,8 +1,8 @@
 {
-  "version": "1.1.13",
+  "version": "1.1.14",
   "url": "https://active-octa.aalliiee81997.workers.dev/majd-law/majd-law-ota.zip",
-  "sha256": "dca915a619bfd85539a66e07a9716f83c7ee777c4775a079532f200f391e87a9",
-  "size": "1.65 MB",
-  "signature": "oq68CckVtKAlIMxj3akCwnUlPoFprylYxzPEbr7cy3A9rIAj4B+F5xtayFuro6AigTul2xvM/Ic9qcnb128ixw==",
-  "notes": "v1.1.13 — إزالة زر التواقيع من قسم الأتعاب وإبقاء التواقيع داخل إيصال PDF فقط، وتحسين ترتيب خانات الأتعاب: خانتا «الأتعاب المتفق عليها» و«المقبوض» جنباً إلى جنب بحجم أوضح وأرقام أكبر، و«المتبقي» في خانة عريضة مميزة أسفلهما، وزرا مشاركة الإيصال والملخص في صف واحد."
+  "sha256": "8dccc20902bd7b427b25cad4cb68e636d06646c6c009c54ec7637f1d027d5324",
+  "size": "1.75 MB",
+  "signature": "Y4eUFQSn3UNm6He7WgzaVjNnsCLFyDOU/xpGx6XBBp+qlpU1QB+sYU0Y36wHpxDpaoqbYKhNFfm7F9/7HTooEQ==",
+  "notes": "v1.1.14 — صفحة إضبارة PDF جديدة بخلفية مكتب المحامي مجد محفوض الثابتة (A4 عمودي، هوامش 12 mm)، مع QR حقيقي 22×22 mm داخل المربع الأبيض في الترويسة، وأقسام شفافة (الموكل والتوكيل، الدعوى والخصوم، سجل الجلسات، الأتعاب والدفعات)، وإخفاء الخانات والأقسام الفارغة، وإبقاء التواقيع مرتبطة بالقسم الأخير."
 }
