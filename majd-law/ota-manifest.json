@@ -1,8 +1,8 @@
 {
-  "version": "1.1.9",
+  "version": "1.1.10",
   "url": "https://active-octa.aalliiee81997.workers.dev/majd-law/majd-law-ota.zip",
-  "sha256": "f87285dcadf01b6d077e3bdab7592d13fd9be55021e29b4e8b469aeec1e5c7a3",
-  "size": "1.63 MB",
-  "signature": "NtbcPrJL/KY+MWZ/GXpz7s+Nwjp+yf6iQYN58P8wOChJJH0uTENPwWCB9ezAhNk6RcxPnJUZ0bj24hFUbG/i5w==",
-  "notes": "v1.1.5 — استبدال أيقونة أندرويد الافتراضية (الروبوت الأخضر) بلوجو التطبيق (icon.png) لجميع كثافات الشاشة (mdpi–xxxhdpi) مع أيقونة دائرية/مربعة و adaptive icon (Android 8+)، وتحديث اسم التطبيق في strings.xml."
+  "sha256": "89d131df4c54fd3f2668ee61210ab76deb27f6ef83378f35474329432ea6106a",
+  "size": "1.64 MB",
+  "signature": "MP5QIESJz7pbRJF8u2UeoSF+XiJTpvTPg2huz2Epeq+fMZHF+IrMWMRor3Vx69p0cSvTDFSYCBV4YYf1ne6wCA==",
+  "notes": "v1.1.10 — رفع المرفقات أثناء إنشاء الجلسة/المهمة (طابور مسودة يُرفع مع الحفظ)، فتح لوحة مرفقات العنصر مباشرة من الرئيسية، فصل زر «عرض التفاصيل» عن «فتح الإضبارة»، منع التفاف عناوين أزرار الرئيسية، ومعالجة أسماء الملفات الطويلة."
 }
