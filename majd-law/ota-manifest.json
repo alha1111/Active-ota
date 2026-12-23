@@ -1,8 +1,8 @@
 {
-  "version": "1.1.21",
+  "version": "1.1.22",
   "url": "https://active-octa.aalliiee81997.workers.dev/majd-law/majd-law-ota.zip",
-  "sha256": "febf7eb46e189da0f00719095deccb550700fd86e86b661678edd6c6d1453667",
+  "sha256": "0a3884d0d388a251229c6c2273631d12e6186c8e9377b61013562b25a329f7b2",
   "size": "1.76 MB",
-  "signature": "IuwwxE16xlQHSaQO/kHHyVnwVl0aUEwAgws4yB8dzWdAfxIYpsTp6QoArx6gaI6LnrOj4V7AF4YKjCJHhW4uDQ==",
-  "notes": "v1.1.21 — إصلاح التوثيق القديم + إزالة الكود الميت + توحيد CSP (بدون تغييرات وظيفية): تحديث README (الإصدار v1.1.21، 102 اختبار وحدة و8 اختبارات E2E، حجم main.js 173,540 بايت، النشر عبر workflow_dispatch فقط، روابط 10 ملفات docs) وCHANGELOG (إضافة ملخصات v1.1.6 → v1.1.20) وdocs (architecture، code-review، security-audit، policies، permissions) لتعكس حالة v1.1.20/21؛ حذف 5 exports غير مستخدمة (isAttachmentViewerOpen، isVisualAttachment، getDraft، isIssuedId، openStandaloneTaskDetails) وفرع «التبليغ والكشوفات» الميت في renderDossierDetail مع معالجاته؛ توحيد CSP في tools/build-branch.mjs مع المصدر الوحيد في index.html؛ ملاحظات «تاريخي» على تقارير v1.1.2/v1.1.3."
+  "signature": "vv31W0hBz9TZG5vhSvNT7TpSROaWB0yEeBegIKNU747Vo2zSf4zHvCzRGVlVsbF4k0q1j3cWIHkU2a5pc64yZQ==",
+  "notes": "v1.1.22 — تسميات الحقول في نموذج «إضافة إضبارة» حسب النوع + أيقونة محكمة ذهبية SVG: في «معاملة إدارية» و«مهام شخصية» أصبحت التسميات «الموضوع» و«الجهة الإدارية» (بلا «نوع الدعوى» ولا «المحكمة»)، بينما تُبقي «دعوى قضائية» التسميات الأصلية «نوع الدعوى / الموضوع» و«موقع المحكمة / الجهة الإدارية»؛ استُبدل رمز 🏛 في بطاقات الجلسات والمهام (داخل الإضبارة وفي الرئيسية) بأيقونة SVG ذهبية للمحكمة (`.court-ico`)."
 }
