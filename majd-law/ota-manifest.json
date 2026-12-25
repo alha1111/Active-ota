@@ -1,8 +1,8 @@
 {
-  "version": "1.1.25",
+  "version": "1.1.26",
   "url": "https://active-octa.aalliiee81997.workers.dev/majd-law/majd-law-ota.zip",
-  "sha256": "b701570edb4c936f5397fda78519b208b9ca827c7f5b8e4650d4752ca0065011",
+  "sha256": "818793624527981d669c75b6672ac733f493c1645c4d013040fb51d505d43609",
   "size": "1.77 MB",
-  "signature": "kRD4ZcQSFlOkhOhF8O0GOGPfcC2mjKJVzDj5QT4fGR6BYJNBpQ1PP0rscylT73MHgx4G/gGgs7/GB/iApsZKYw==",
-  "notes": "v1.1.25 — إصدار قناة OTA: تحديث سطح المكتب (Windows) بالواجهة الجديدة المخصصة للفأرة (شريط جانبي يمين 248px، هيدر ثابت، محتوى بعرض أقصى 1180px، بطاقات في عمودين، تحديد نص وأشرطة تمرير ظاهرة) مع التحديث التلقائي الموقّع (ECDSA P-256/SHA-256) الذي يعمل عبر قناة OTA نفسها: نافذة «تنزيل/لاحقاً»، شريط تقدم، تحقق sha256، استخراج آمن، تفعيل ذرّي، ورجوع تلقائي للنسخة السابقة عند أي فشل. لا تغيير وظيفي على تطبيق الهاتف وتصميمه."
+  "signature": "ksfL532ZKiw2cULwly7XWMBdxhpRQhz0xDySKQ5KF/xYiBPAGACb+jwxUgX0HnsNtCqWVPMZlZXKZ1/WfdNZDw==",
+  "notes": "v1.1.26 — إضافة شاشة «المساعد» عبر Worker مستقل (majd-law-ai) بترتيب مزودين Gemini ← Cloudflare Workers AI ← Groq، مع فحص ترويسة التطبيق وفحص جلسة المكتب عند توفرها، وحدود حجم للطلب، وعزل نص السياق داخل وسم واضح لمنع حقن التعليمات. إضافة بحث نصي محلي في الموكلين والإضبارات والمهام المحفوظة على الجهاز، وتحديث CSP لإضافة نطاق worker المساعد. لا تغيير على البيانات أو المزامنة."
 }
