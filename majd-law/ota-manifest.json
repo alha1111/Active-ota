@@ -1,8 +1,8 @@
 {
-  "version": "1.1.27",
+  "version": "1.1.28",
   "url": "https://active-octa.aalliiee81997.workers.dev/majd-law/majd-law-ota.zip",
-  "sha256": "f03c6408c1f8a1c754c768ac8189ea7b5f5d26787f8fd2e46684bba71863d12f",
+  "sha256": "4882de02394e339dc348e7e5f9bf49b7b78fae83d1624e0660facd8cb3a58663",
   "size": "1.77 MB",
-  "signature": "NC+vSSd3BEClHt/PY/aD5MWv23u5Ou1/1CVDkRhegECx5rY9i7NpE165ci3WCZefUd+EHK9YzB0Du/G5QnJVOA==",
+  "signature": "jzglizTz7u9UvEX3aZVyQ8WjcA1l3esDaxUyUzAX5nstdiHPcmfHjlgWTtdhac/kIXXDkT919rk/tCOMyHIFqQ==",
   "notes": "v1.1.26 — إضافة شاشة «المساعد» عبر Worker مستقل (majd-law-ai) بترتيب مزودين Gemini ← Cloudflare Workers AI ← Groq، مع فحص ترويسة التطبيق وفحص جلسة المكتب عند توفرها، وحدود حجم للطلب، وعزل نص السياق داخل وسم واضح لمنع حقن التعليمات. إضافة بحث نصي محلي في الموكلين والإضبارات والمهام المحفوظة على الجهاز، وتحديث CSP لإضافة نطاق worker المساعد. لا تغيير على البيانات أو المزامنة."
 }
